@@ -1,0 +1,15 @@
+RANKED BACKDOOR INDICATORS  (files scanned: 416)
+
+1. score 8  \scripts\0401_LocalScript_game.StarterPlayer.StarterPlayerScripts.RbxInputController.ControlInput.lua
+  [setfenv] 757:             local v246 = setfenv
+  [setfenv] 777:                 local v257 = setfenv
+
+2. score 5  \scripts\0329_ModuleScript_game.StarterPlayer.StarterPlayerScripts.SHC.AdminPanel.lua
+  [owner literal] 446:             v169 = "owner"
+
+3. score 5  \scripts\0119_ModuleScript_game.Players.Dolitlissss.PlayerScripts.SHC.AdminPanel.lua
+  [owner literal] 446:             v169 = "owner"
+
+4. score 5  \scripts\0016_ModuleScript_game.Players.Dolitlissss.PlayerScripts.SHC.CivilUI.lua
+  [owner literal] 7189:     ["ownerPages"] = {
+

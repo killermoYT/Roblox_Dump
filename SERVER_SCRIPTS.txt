@@ -1,0 +1,7 @@
+SERVER-ONLY SCRIPTS (no replicated bytecode)
+  [nil] game.StarterPlayer.PlayerModule.InputSetup
+  [nil] game.StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityServer
+
+CLIENT-CONTEXT SCRIPTS (bytecode present, already dumped)
+  [nil] game.StarterPlayer.PlayerModule.PlayerScriptsLoader (69 bytes)
+  [nil] game.StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityClient (36 bytes)
